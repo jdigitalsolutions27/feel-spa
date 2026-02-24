@@ -44,7 +44,7 @@ const business = {
   tagline: "Premium Massage and Wellness in Tacloban City",
   type: "Massage and Wellness Spa",
   // EDIT THIS: Live website URL after Vercel deployment
-  siteUrl: "https://feelathomespatacloban.vercel.app",
+  siteUrl: "https://feelathomespa.vercel.app",
   // EDIT THIS: Facebook page URL
   facebookUrl: "https://www.facebook.com/feelathomespatacloban",
   // EDIT THIS: Business phone number
