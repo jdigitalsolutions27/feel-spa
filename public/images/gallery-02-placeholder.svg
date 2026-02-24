@@ -1,0 +1,34 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200' fill='none'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='900' y2='1200' gradientUnits='userSpaceOnUse'>
+      <stop offset='0' stop-color='#f3ded9'/>
+      <stop offset='0.55' stop-color='#f7f0e8'/>
+      <stop offset='1' stop-color='#c1e1d9'/>
+    </linearGradient>
+    <linearGradient id='wall' x1='0' y1='140' x2='0' y2='900' gradientUnits='userSpaceOnUse'>
+      <stop offset='0' stop-color='#fff9f3'/>
+      <stop offset='1' stop-color='#f0e3d8'/>
+    </linearGradient>
+  </defs>
+
+  <rect width='900' height='1200' fill='url(#bg)'/>
+  <circle cx='726' cy='190' r='188' fill='white' fill-opacity='0.52'/>
+
+  <rect x='68' y='124' width='764' height='740' rx='34' fill='url(#wall)'/>
+  <rect x='68' y='820' width='764' height='280' rx='34' fill='#e7d4c6'/>
+
+  <rect x='160' y='650' width='620' height='124' rx='32' fill='#bb958a'/>
+  <rect x='178' y='626' width='584' height='56' rx='24' fill='#f6ede8'/>
+
+  <path d='M404 566c36 0 66 26 72 61l4 54H328l4-52c6-36 36-63 72-63Z' fill='#83a39a'/>
+  <circle cx='404' cy='548' r='33' fill='#efc4b0'/>
+  <path d='M378 542c8-17 22-28 39-31 15 4 28 14 36 30-10-3-20-5-31-5-15 0-30 2-44 6Z' fill='#725c55'/>
+
+  <rect x='650' y='632' width='48' height='86' rx='12' fill='#f9efe5'/>
+  <rect x='722' y='654' width='34' height='64' rx='10' fill='#fcf5ed'/>
+  <ellipse cx='674' cy='632' rx='16' ry='9' fill='#ffd8a5'/>
+  <ellipse cx='739' cy='654' rx='12' ry='7' fill='#ffd8a5'/>
+
+  <path d='M126 852c30-57 65-108 104-153 37 46 72 98 104 153H126Z' fill='#87b1a1'/>
+  <path d='M770 852c-24-57-54-108-90-153-37 46-70 98-100 153h190Z' fill='#87b1a1'/>
+</svg>

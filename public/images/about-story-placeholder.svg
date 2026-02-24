@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900' fill='none'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1200' y2='900' gradientUnits='userSpaceOnUse'>
+      <stop offset='0' stop-color='#f8e1d5'/>
+      <stop offset='0.5' stop-color='#f8f1e8'/>
+      <stop offset='1' stop-color='#d5ebe2'/>
+    </linearGradient>
+    <linearGradient id='panel' x1='0' y1='110' x2='0' y2='640' gradientUnits='userSpaceOnUse'>
+      <stop offset='0' stop-color='#fff8f1'/>
+      <stop offset='1' stop-color='#f0e2d8'/>
+    </linearGradient>
+  </defs>
+
+  <rect width='1200' height='900' fill='url(#bg)'/>
+  <rect x='80' y='90' width='1040' height='580' rx='40' fill='url(#panel)'/>
+  <rect x='80' y='630' width='1040' height='190' rx='44' fill='#e6d2c4'/>
+
+  <rect x='190' y='230' width='300' height='350' rx='24' fill='#f9efe7'/>
+  <rect x='710' y='230' width='300' height='350' rx='24' fill='#f9efe7'/>
+
+  <path d='M507 576c19-98 82-156 181-156 100 0 163 58 182 156H507Z' fill='#7c9f95'/>
+  <circle cx='604' cy='372' r='47' fill='#f2c9b8'/>
+  <circle cx='778' cy='372' r='47' fill='#efc3af'/>
+  <path d='M563 356c8-24 23-38 45-44 24 6 40 20 47 44-14-8-29-12-46-12-17 0-32 4-46 12Z' fill='#6d5650'/>
+  <path d='M736 355c7-23 21-37 42-43 22 6 38 20 44 43-13-8-27-12-43-12-16 0-30 4-43 12Z' fill='#6a5852'/>
+
+  <rect x='310' y='555' width='90' height='70' rx='12' fill='#f8efe6'/>
+  <rect x='420' y='555' width='70' height='70' rx='12' fill='#f5ede3'/>
+  <ellipse cx='355' cy='553' rx='26' ry='14' fill='#ffd8a5'/>
+  <ellipse cx='454' cy='552' rx='20' ry='10' fill='#ffd8a5'/>
+
+  <path d='M144 620c34-66 75-124 123-176 40 53 83 111 123 176H144Z' fill='#b8d8cf'/>
+  <path d='M988 620c-30-66-67-124-111-176-44 53-84 111-120 176h231Z' fill='#b8d8cf'/>
+
+  <circle cx='1010' cy='170' r='120' fill='white' fill-opacity='0.55'/>
+  <circle cx='180' cy='170' r='94' fill='white' fill-opacity='0.42'/>
+</svg>
